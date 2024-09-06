@@ -1,11 +1,10 @@
 # Download and run Ruined.
 
 ## Options
-You can choose to download the .exe file (Only for windows)
+* [Windows (run the .exe)](https://github.com/Mikert1/Ruined/wiki/Download-and-run-Ruined#download-exe-steps-windows-only)
+* [Linux, Mac and windows (Download Love2d Framework)](https://github.com/Mikert1/Ruined/wiki/Download-and-run-Ruined#download-exe-steps-windows-only)
 
-Or choose to download the .love file (LÖVE Download needed)
-
-### Download .exe steps (Windows only)
+### Download and run the .exe file (Windows only)
 1. Download the .zip from the latest version on the [Releases Page](https://github.com/Mikert1/Ruined/releases)
 2. Extract the .zip folder.
 3. Now you have a normal folder with a lot of .dll files and a .exe. Now dubble click the .exe file. 
