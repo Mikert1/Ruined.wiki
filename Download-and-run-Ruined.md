@@ -16,3 +16,10 @@ _Please note: This popup is becouse i am a unknown publisher. But still be caref
 Still any problems?
 Try emailing me on: contact@mikert.com
 
+### Download LÖVE to run ruined
+1. Download [LÖVE](https://love2d.org/) from their website or via terminal (linux)
+2. 
+
+
+Still any problems?
+Try emailing me on: contact@mikert.com
